@@ -1,3 +1,5 @@
+
+
 # egg-sms
 
 [![NPM version][npm-image]][npm-url]
@@ -45,10 +47,8 @@ exports.sms = {
 ```js
 // {app_root}/config/config.default.js
 exports.sms = {
-  client: {
-    accessKeyId: 'your access key',
-    secretAccessKey: 'your access secret'
-  }
+  accessKeyId: 'your access key',
+  secretAccessKey: 'your access secret'
 }
 ```
 
